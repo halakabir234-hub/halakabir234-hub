@@ -1,6 +1,6 @@
-# Hi there! I'm Hala 👋
+# Hi there! I'm Hala 👋 The Youngest 11 year old Girl 
 
-### CEO & CTO @ EcoQuantum Solution | Tech Entrepreneur | Python Educator
+### Founder & CTO @ EcoQuantum Solution | Tech Entrepreneur | Python Educator
 
 Welcome to my GitHub! I'm passionate about building AI-driven solutions for environmental research and empowering the next generation of coders.
 
