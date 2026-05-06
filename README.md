@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there! I'm Hala 👋
 
-<!--
-**halakabir234-hub/halakabir234-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CEO & CTO @ EcoQuantum Solution | Tech Entrepreneur | Python Educator
 
-Here are some ideas to get you started:
+Welcome to my GitHub! I'm passionate about building AI-driven solutions for environmental research and empowering the next generation of coders.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌍 **Currently working on:** Refining EcoQuantum Solution (AI for earthquake & flood analysis).
+- 🐍 **Teaching:** "Python for Beginners" – making coding accessible for kids and starters.
+- 🥋 **Fun Fact:** I'm a Taekwondo Black Belt with 12 gold medals!
+- 🤝 **I’m looking to collaborate on:** Open-source AI projects and educational tech.
+
+---
+
+### 🛠 Tech Stack
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
+![AI](https://img.shields.io/badge/Artificial_Intelligence-robot?style=for-the-badge&color=blue)
+![Blockchain](https://img.shields.io/badge/Blockchain-link?style=for-the-badge&color=orange)
+
+**Let's connect!** 
+[https://www.facebook.com/profile.php?id=61562563944122]
+[https://www.linkedin.com/in/muhammad-kabir-daughter-02552b31b/]
+[https://www.youtube.com/@LearnwithHala-r2v]
+[https://x.com/AfiaOld58450]
+[https://discord.gg/rCj7W9WA]
